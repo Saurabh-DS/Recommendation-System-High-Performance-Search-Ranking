@@ -1,0 +1,16 @@
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+pyarrow>=14.0.0
+tqdm
+faker
+matplotlib
+seaborn
+lightgbm>=4.0.0
+torch>=2.0.0
+imbalanced-learn
+shap
+uvicorn
+fastapi
+pydantic

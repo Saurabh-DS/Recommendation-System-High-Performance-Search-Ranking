@@ -1,0 +1,18 @@
+{
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "user_embed_dim": 32,
+  "item_embed_dim": 32,
+  "cat_embed_dim": 8,
+  "best_val_auc": 0.5539408792512652,
+  "epochs_trained": 15,
+  "gpu_optimizations": {
+    "amp_fp16": false,
+    "cudnn_benchmark": false,
+    "tf32_enabled": false,
+    "pin_memory": false,
+    "non_blocking_transfer": true,
+    "torch_compile": false,
+    "grad_set_to_none": true
+  }
+}
